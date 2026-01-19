@@ -20,7 +20,7 @@ function MyList(props: ListProps) {
             key={item.id}
             onClick={() => props.updateList(item.id)}
             style={{ 
-              textDecoration: item.clicked ? 'line-through' : 'none',
+              textDecoration: item.clicked ? 'line-through' : '',
               cursor: 'pointer'
             }}
           >
